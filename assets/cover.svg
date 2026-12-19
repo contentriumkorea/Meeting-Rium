@@ -1,1 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400"><rect width="1200" height="400" rx="24" fill="#191919"/><text x="65" y="92" fill="#999" font-family="Segoe UI,Arial" font-size="20" letter-spacing="5">CONTENTRIUM</text><text x="62" y="170" fill="white" font-family="Segoe UI,Arial" font-size="60" font-weight="600">Meeting</text><text x="65" y="215" fill="#b8b8b8" font-family="Segoe UI,Arial" font-size="22">Record. Understand. Organize.</text><g stroke="#666" stroke-width="6" stroke-linecap="round"><path d="M690 170v60 M710 145v110 M730 180v40 M750 120v160 M770 155v90 M790 175v50 M810 140v120 M830 165v70 M850 180v40 M870 150v100 M890 125v150 M910 170v60 M930 185v30 M950 160v80 M970 140v120 M990 170v60 M1010 185v30 M1030 160v80 M1050 175v50 M1070 185v30"/></g><path d="M65 300H1135" stroke="#393939"/><text x="65" y="347" fill="#ccc" font-family="Segoe UI,Arial" font-size="18">Windows x64 · Local transcription · AI summaries · Export</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 294" width="1200" height="294" role="img" aria-labelledby="title desc">
+  <title id="title">Meeting Rium</title>
+  <desc id="desc">녹음, 전사, 요약과 검색을 한곳에서. Windows x64용 Meeting Rium.</desc>
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0f3f0"/><stop offset="1" stop-color="#e1e7e2"/></linearGradient>
+    <linearGradient id="play" x1="0" y1="0" x2=".9" y2=".8"><stop stop-color="#ffa16f"/><stop offset="1" stop-color="#ff6329"/></linearGradient>
+    <filter id="elevation" x="-30%" y="-60%" width="180%" height="240%">
+      <feDropShadow dx="-6" dy="-8" stdDeviation="9" flood-color="#fff" flood-opacity=".96"/>
+      <feDropShadow dx="7" dy="10" stdDeviation="10" flood-color="#21352d" flood-opacity=".19"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="294" rx="34" fill="#e4e8e5"/>
+  <g font-family="Pretendard, Segoe UI, Arial, sans-serif" font-weight="500" fill="#1f2a26">
+    <g transform="translate(68 58)">
+      <rect width="29" height="29" rx="9" fill="#23312c"/>
+      <path d="M6.5 13v4m4-8v11m4-14v17m4-13v9m4-6v4" stroke="#f2f6f3" stroke-width="2.3" stroke-linecap="round"/>
+      <text x="42" y="20" letter-spacing="2.4" font-size="15">CONTENTRIUM</text>
+      <text x="-2" y="114" letter-spacing="-3" font-size="79">Meeting <tspan font-weight="300" fill="#52645c">Rium</tspan></text>
+      <text x="1" y="166" font-size="23" letter-spacing="-.7" fill="#475750" font-weight="300">녹음부터 전사, 요약과 검색까지 한곳에서</text>
+    </g>
+    <rect x="582" y="55" width="553" height="184" rx="53" fill="url(#shell)" stroke="#f9fcfa" filter="url(#elevation)"/>
+    <circle cx="671" cy="146" r="54" fill="url(#play)" filter="url(#elevation)"/>
+    <path d="M660 128q0-5 5-2l26 17q5 3 0 6l-26 17q-5 3-5-2z" fill="none" stroke="#202e28" stroke-linejoin="round" stroke-width="3.4"/>
+    <rect x="745" y="106" width="343" height="76" rx="38" stroke="#cbd4ce" fill="#dce2dd"/>
+    <g stroke-width="2.8" stroke-linecap="round"><path d="M768 141v6" stroke="#f06936"/><path d="M773 137v14" stroke="#f06936"/><path d="M778 139v10" stroke="#f06936"/><path d="M783 132.5v23" stroke="#f06936"/><path d="M788 137v14" stroke="#f06936"/><path d="M793 128.5v31" stroke="#f06936"/><path d="M798 122v44" stroke="#f06936"/><path d="M803 133v22" stroke="#f06936"/><path d="M808 129v30" stroke="#f06936"/><path d="M813 138v12" stroke="#f06936"/><path d="M818 135v18" stroke="#f06936"/><path d="M823 140v8" stroke="#f06936"/><path d="M828 142v4" stroke="#f06936"/><path d="M833 138v12" stroke="#f06936"/><path d="M838 135v18" stroke="#f06936"/><path d="M843 137v14" stroke="#f06936"/><path d="M848 125.5v37" stroke="#f06936"/><path d="M853 116.5v55" stroke="#f06936"/><path d="M858 120.5v47" stroke="#f06936"/><path d="M863 132v24" stroke="#f06936"/><path d="M868 123.5v41" stroke="#f06936"/><path d="M873 129v30" stroke="#f06936"/><path d="M878 137.5v13" stroke="#f06936"/><path d="M883 132v24" stroke="#7f9089"/><path d="M888 137.5v13" stroke="#7f9089"/><path d="M893 137v14" stroke="#7f9089"/><path d="M898 139.5v9" stroke="#7f9089"/><path d="M903 140.5v7" stroke="#7f9089"/><path d="M908 135v18" stroke="#7f9089"/><path d="M913 127v34" stroke="#7f9089"/><path d="M918 130.5v27" stroke="#7f9089"/><path d="M923 126v36" stroke="#7f9089"/><path d="M928 119.5v49" stroke="#7f9089"/><path d="M933 128v32" stroke="#7f9089"/><path d="M938 133v22" stroke="#7f9089"/><path d="M943 135.5v17" stroke="#7f9089"/><path d="M948 139v10" stroke="#7f9089"/><path d="M953 140.5v7" stroke="#7f9089"/><path d="M958 138v12" stroke="#7f9089"/><path d="M963 133v22" stroke="#7f9089"/><path d="M968 128.5v31" stroke="#7f9089"/><path d="M973 135v18" stroke="#7f9089"/><path d="M978 126v36" stroke="#7f9089"/><path d="M983 132v24" stroke="#7f9089"/><path d="M988 139v10" stroke="#7f9089"/><path d="M993 136v16" stroke="#7f9089"/><path d="M998 140.5v7" stroke="#7f9089"/><path d="M1003 141.5v5" stroke="#7f9089"/><path d="M1008 139v10" stroke="#7f9089"/><path d="M1013 133.5v21" stroke="#7f9089"/><path d="M1018 135.5v17" stroke="#7f9089"/><path d="M1023 131v26" stroke="#7f9089"/><path d="M1028 137v14" stroke="#7f9089"/><path d="M1033 139v10" stroke="#7f9089"/><path d="M1038 141.5v5" stroke="#7f9089"/><path d="M1043 138v12" stroke="#7f9089"/><path d="M1048 133v22" stroke="#7f9089"/><path d="M1053 136v16" stroke="#7f9089"/><path d="M1058 139.5v9" stroke="#7f9089"/><path d="M1063 141.5v5" stroke="#7f9089"/></g>
+    <path d="M881 113v61" stroke="#d45321" stroke-width="1.5"/><circle cx="881" cy="112" r="3.4" fill="#f06936"/>
+    <text x="755" y="91" font-size="16" fill="#384a42">녹음 보관함</text>
+    <text x="755" y="210" font-size="15" font-weight="300" fill="#495d54">02:15</text>
+    <text x="1073" y="210" text-anchor="end" font-size="15" font-weight="300" fill="#495d54">06:00</text>
+  </g>
+</svg>

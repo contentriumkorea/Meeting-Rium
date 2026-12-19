@@ -4,6 +4,7 @@
 
 | Component | Upstream / source | License |
 | --- | --- | --- |
+| Pretendard Light & Medium 1.3.9 (Meeting Rium 1.1.0+) | https://github.com/orioncactus/pretendard | SIL Open Font License 1.1, included as Pretendard-OFL.txt |
 | .NET runtime | https://github.com/dotnet/runtime | MIT and included third-party notices |
 | Microsoft WebView2 SDK | https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.4314.35 | Included SDK license and notices |
 | Node.js 24.18.0 | https://nodejs.org/dist/v24.18.0/ | Included Node.js LICENSE |
